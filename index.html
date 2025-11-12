@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List (CRUD)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app" aria-live="polite">
+    <h1>To-Do List (CRUD)</h1>
+
+    <div class="controls" aria-label="add task">
+      <input id="newTask" type="text" placeholder="Add a new task and press Add" />
+      <button id="addBtn">Add</button>
+    </div>
+
+    <div class="list" id="taskList"></div>
+
+    <div class="small">Tasks are saved to your browser (localStorage).</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
